@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<!-- saved from url=(0049)file:///C:/Users/SEREN/Untitled-25S.html#iletisim -->
+<html lang="tr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarih Maratonu | Geçmişin İzinde</title>
+
+    <link href="./index.html25_files/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --gold: #ffc107;
+            --dark: #121212;
+        }
+
+        body {
+            background-color: var(--dark);
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        /* Hero Bölümü */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url("https://images.pexels.com/photos/1563356/pexels-photo-1563356.jpeg");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            text-align: center;
+        }
+
+        section { padding: 80px 0; scroll-margin-top: 70px; }
+
+        /* Kart Tasarımı (Ürünler) */
+        .card {
+            background-color: #1e1e1e;
+            border: 1px solid #333;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+            height: 100%;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: var(--gold);
+        }
+
+        .card-img-top {
+            height: 250px;
+            object-fit: contain;
+            background-color: #ffffff;
+            padding: 10px;
+        }
+
+        /* Form ve Modal */
+        .modal-content { background-color: #222; border: 1px solid var(--gold); }
+        .form-control { background-color: #333; color: #fff; border: 1px solid #444; }
+        .form-control:focus { background-color: #444; color: #fff; border-color: var(--gold); box-shadow: none; }
+        
+        .navbar { border-bottom: 1px solid #333; }
+    </style>
+</head>
+<body class="" style="">
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold text-warning" href="file:///C:/Users/SEREN/Untitled-25S.html#ana-sayfa">TARİH MARATONU</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="file:///C:/Users/SEREN/Untitled-25S.html#ana-sayfa">Ana Sayfa</a></li>
+                <li class="nav-item"><a class="nav-link" href="file:///C:/Users/SEREN/Untitled-25S.html#hakkimizda">Hakkımızda</a></li>
+                <li class="nav-item"><a class="nav-link" href="file:///C:/Users/SEREN/Untitled-25S.html#hizmetler">Hizmetler</a></li>
+                <li class="nav-item"><a class="nav-link" href="file:///C:/Users/SEREN/Untitled-25S.html#urunler">Ürünler</a></li>
+                <li class="nav-item"><a class="nav-link" href="file:///C:/Users/SEREN/Untitled-25S.html#iletisim">İletişim</a></li>
+                <li class="nav-item ms-lg-3">
+                    <button class="btn btn-warning btn-sm fw-bold" data-bs-toggle="modal" data-bs-target="#authModal">Giriş / Kayıt</button>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<header id="ana-sayfa" class="hero text-center">
+    <div class="container">
+        <h1 class="display-2 fw-bold">GEÇMİŞTEN GELECEĞE</h1>
+        <p class="lead fs-4">Zamanın izi tarihin derinliğinde.</p>
+        <div class="mt-4">
+            <a href="file:///C:/Users/SEREN/Untitled-25S.html#hakkimizda" class="btn btn-outline-light btn-lg me-2">Daha Fazla</a>
+            <a href="file:///C:/Users/SEREN/Untitled-25S.html#iletisim" class="btn btn-warning btn-lg fw-bold">Abone Ol</a>
+        </div>
+    </div>
+</header>
+
+<section>
+    <div class="container text-center">
+        <h2 class="mb-4 text-warning">Ana Sayfa</h2>
+        <p class="lead">Tarih Maratonu, geçmişin izlerini geleceğe taşıyan bir bilgi ve keşif platformudur. Tarihi daha anlaşılır, ulaşılabilir ve ilgi çekici hâle getirmeyi amaçlıyoruz.</p>
+    </div>
+</section>
+
+<section id="hakkimizda">
+    <div class="container">
+        <h2 class="text-warning mb-4">Hakkımızda</h2>
+        <p class="lead text-secondary">Tarih Maratonu; tarih tutkunu araştırmacılar, eğitmenler ve içerik üreticilerinin bir araya gelmesiyle oluşturulmuş bir projedir.</p>
+        <div class="row mt-5">
+            <div class="col-md-6 mb-4">
+                <h4 class="text-warning">Misyonumuz</h4>
+                <ul class="text-light">
+                    <li>Tarihi olayları sade ve anlaşılır sunmak</li>
+                    <li>Tarihe olan ilgiyi artırmak</li>
+                    <li>Güvenilir dijital arşiv oluşturmak</li>
+                </ul>
+            </div>
+            <div class="col-md-6">
+                <h4 class="text-warning">Vizyonumuz</h4>
+                <p class="text-light">Türkiye’nin en kapsamlı dijital tarih platformu olmak ve tarih bilincini yeni nesillere modern araçlarla aşılamak.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="hizmetler" class="bg-dark bg-opacity-50">
+    <div class="container text-center">
+        <h2 class="text-warning mb-5">Hizmetler</h2>
+        <div class="row text-start">
+            <div class="col-md-6 mb-3">
+                <p><strong>Tarihsel İçerikler:</strong> Kronolojik ve tematik anlatımlar</p>
+                <p><strong>Video Eğitimler:</strong> Kısa ve akıcı tarih dersleri</p>
+            </div>
+            <div class="col-md-6 mb-3">
+                <p><strong>Dijital Arşiv:</strong> Belgeler, görseller ve notlar</p>
+                <p><strong>Eğitim Materyalleri:</strong> Öğrenci ve öğretmen kaynakları</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="urunler">
+    <div class="container">
+        <h2 class="text-center text-warning mb-5">Ürünlerimiz</h2>
+        <div class="row g-4 text-center">
+            <div class="col-md-3">
+                <div class="card shadow">
+                    <img src="./index.html25_files/images" class="card-img-top" alt="Tarih Kitapları">
+                    <div class="card-body">
+                        <h5 class="card-title text-warning">Tarih Kitapları</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow">
+                    <img src="./index.html25_files/1545891684dijitalegitim.jpg" class="card-img-top" alt="Dijital Ders Notları">
+                    <div class="card-body">
+                        <h5 class="card-title text-warning">Dijital Ders Notları</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow">
+                    <img src="./index.html25_files/4659f36af42ded67d3365541dfb91dd4.jpg" class="card-img-top" alt="Poster &amp; Tablolar">
+                    <div class="card-body">
+                        <h5 class="card-title text-warning">Poster &amp; Tablolar</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card shadow">
+                    <img src="./index.html25_files/1767525230" class="card-img-top" alt="PDF Arşiv Paketleri">
+                    <div class="card-body">
+                        <h5 class="card-title text-warning">PDF Arşiv Paketleri</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="iletisim" class="bg-dark bg-opacity-50">
+    <div class="container text-center">
+        <h2 class="text-warning mb-4">İletişim</h2>
+        <p><strong>E-posta:</strong> info@tarihmaratonu.com | <strong>Adres:</strong> Erzurum / Türkiye</p>
+        <form class="mt-4 mx-auto" style="max-width: 500px; text-align: left;">
+            <div class="mb-3">
+                <input type="text" class="form-control" placeholder="Ad Soyad" required="">
+            </div>
+            <div class="mb-3">
+                <input type="email" class="form-control" placeholder="E-posta" required="">
+            </div>
+            <div class="mb-3">
+                <textarea class="form-control" rows="4" placeholder="Mesajınız" required=""></textarea>
+            </div>
+            <button type="submit" class="btn btn-warning w-100 fw-bold">Mesajı Gönder</button>
+        </form>
+    </div>
+</section>
+
+<footer class="py-4 text-center border-top border-secondary">
+    <p class="text-secondary mb-0">© 2026 Tarih Maratonu - Tüm Hakları Saklıdır.</p>
+</footer>
+
+<div class="modal fade" id="authModal" tabindex="-1" aria-hidden="true" style="display: none;">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header border-secondary">
+                <h5 class="modal-title text-warning">Oturum İşlemleri</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body p-4 text-center">
+                <input type="email" class="form-control mb-2" placeholder="E-posta">
+                <input type="password" class="form-control mb-3" placeholder="Şifre">
+                <button class="btn btn-warning w-100 fw-bold mb-3" onclick="alert(&#39;Giriş Yapıldı&#39;)">Giriş Yap</button>
+                <button class="btn btn-outline-light btn-sm w-100" onclick="alert(&#39;Kayıt Formu&#39;)">Hesap Oluştur</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="./index.html25_files/bootstrap.bundle.min.js.indir"></script>
+
+
+</body></html>
